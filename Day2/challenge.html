@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Bootcamp Registration Form</title>
+  </head>
+  <body>
+    <header>
+      <h1>Bootcamp Registration Form</h1>
+    </header>
+
+    <main>
+      <section>
+        <form>
+          <label for="name">Student Name:</label>
+          <input type="text" id="name" /><br /><br />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" /><br /><br />
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" /><br /><br />
+
+          <label>Gender:</label>
+          <input type="radio" name="gender" value="male" /> Male
+          <input type="radio" name="gender" value="female" /> Female<br /><br />
+
+          <label for="course">Course:</label>
+          <select name="course">
+            <option value="web_development">Web Development</option>
+            <option value="data_science">Data Science</option>
+            <option value="cyber_security">Cyber Security</option></select
+          ><br /><br />
+
+          <label for="address">Address:</label>
+          <textarea id="address"></textarea><br /><br />
+
+          <label for="photo">Upload Photo:</label>
+          <input type="file" id="photo" /><br /><br />
+
+          <input type="checkbox" id="terms" />
+          <label for="terms">I agree to the Terms & Conditions</label
+          ><br /><br />
+
+          <input type="submit" value="Submit" />
+          <input type="reset" value="Reset" />
+        </form>
+      </section>
+    </main>
+
+    <aside>
+      <audio controls>
+        <source src="./assets/tech.wav" type="audio/wav" />
+        Your browser does not support the audio element.
+      </audio>
+
+      <video controls width="640" height="360">
+        <source src="./assets/coding.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7195.02232694871!2d85.0980680740974!3d25.62115516440083!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed5785d7da3da9%3A0x21f4979bd64c315d!2sNorth%20Patel%20Nagar%2C%20Adarsh%20Colony%2C%20North%20Shastri%20Nagar%2C%20Patna%2C%20Bihar!5e0!3m2!1sen!2sin!4v1785238576565!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </aside>
+  </body>
+</html>
